@@ -1,0 +1,34 @@
+# Configuração de line endings para diferentes tipos de arquivo
+
+# Arquivos de texto devem usar LF (Unix style)
+* text=auto eol=lf
+
+# Scripts executáveis devem manter LF
+*.sh text eol=lf
+gradlew text eol=lf
+android/gradlew text eol=lf
+
+# Arquivos de propriedades do Gradle devem usar LF
+*.properties text eol=lf
+gradle-wrapper.properties text eol=lf
+
+# Arquivos de lock devem usar LF
+*.lock text eol=lf
+uv.lock text eol=lf
+
+# Arquivos binários não devem ser modificados
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.apk binary
+*.aab binary
+*.jar binary
+*.class binary
+*.so binary
+*.dll binary
+*.exe binary
+*.bin binary
+
